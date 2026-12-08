@@ -1,0 +1,46 @@
+UAV PROPELLER DESIGN - SUMMARY
+==============================
+
+VALIDATION (UIUC wind tunnel, APC Thin Electric 10x7 and 9x6)
+  propeller                  rpm Ncrit  CT rms  CP rms  eta pk   test
+  APC Thin Electric 10x7    4007     9   17.7%   13.4%   0.613  0.680
+  APC Thin Electric 10x7    4007     5    4.5%    4.8%   0.729  0.680
+  APC Thin Electric 10x7    5001     9   14.4%   16.8%   0.667  0.692
+  APC Thin Electric 10x7    5001     5    8.4%    5.5%   0.755  0.692
+  APC Thin Electric 10x7    6015     9    9.7%   13.0%   0.708  0.704
+  APC Thin Electric 10x7    6015     5    5.0%    4.2%   0.776  0.704
+  APC Thin Electric 9x6     4003     9   18.6%   16.2%   0.568  0.666
+  APC Thin Electric 9x6     4003     5    5.3%    6.5%   0.692  0.666
+  APC Thin Electric 9x6     5000     9   30.2%   27.4%   0.622  0.675
+  APC Thin Electric 9x6     5000     5   13.7%   11.5%   0.721  0.675
+  APC Thin Electric 9x6     6015     9   13.1%   14.4%   0.666  0.684
+  APC Thin Electric 9x6     6015     5   11.1%    8.2%   0.743  0.684
+  (RMS errors as % of the static coefficient of each run)
+
+REQUIREMENTS (from the 6-DOF trim, stock propulsion model)
+  cruise thrust at 25 m/s        10.33 N
+  10 deg climb at 25 m/s         29.04 N
+  level flight at 32 m/s         16.01 N
+  static thrust (0.5 W)          53.96 N
+  peak full-throttle current     40.36 A
+
+SELECTED DESIGN
+  MIL blade designed at 3960 rpm, Cl = 0.63, NACA 4412, 2 blades, D = 20 in, pitch at 0.75R = 17.3 in
+  Adkins-Liebeck vs BEMT at the design point: thrust +0.77 %, efficiency +0.0009
+  CAD: single valid solid, 43.3 cm^3, results/cad/mil_propeller.step
+
+CRUISE AT 25 m/s (BEMT + motor model; simulator trim in brackets)
+                              battery W  throttle    rpm  eta prop  eta motor  endurance
+  simulator stock model       382.1 (382.1)  0.774    4912    0.792      0.853    55.8 min
+  APC-type blade (resized)    356.7 (356.7)  0.628    3965    0.836      0.866    59.7 min
+  MIL design                  356.4 (356.5)  0.626    3954    0.837      0.866    59.8 min
+  endurance: 12S 10 Ah pack, 80 % usable
+
+ENVELOPE (6-DOF trim, throttle <= 1)
+                              top speed  climb at 25 m/s  static T   peak I
+  simulator stock model        32.45 m/s         14.8 deg    84.6 N   40.4 A
+  APC-type blade (resized)     41.27 m/s         22.5 deg    56.3 N   40.3 A
+  MIL design                   41.44 m/s         22.5 deg    55.6 N   40.3 A
+
+Cruise battery power -6.7 % against the stock model; MIL vs resized APC-type blade: -0.3 W.
+Sensitivity, Ncrit = 5 polars: MIL 343.9 W, APC-type 344.7 W.

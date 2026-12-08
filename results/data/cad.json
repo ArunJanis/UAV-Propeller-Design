@@ -1,0 +1,19 @@
+{
+  "valid": true,
+  "n_solids": 1,
+  "volume": 43274.36219623872,
+  "bbox": [
+    -253.94453613082453,
+    253.94453613082453,
+    -20.0000001,
+    20.0000001,
+    -14.992562650723379,
+    8.488884454268273
+  ],
+  "step": "results/cad/mil_propeller.step",
+  "stl": "results/cad/mil_propeller.stl",
+  "n_section_curves": 35,
+  "pitch_75_in": 17.303692458849525,
+  "hub_diameter_mm": 40.0,
+  "bore_mm": 8.0
+}
