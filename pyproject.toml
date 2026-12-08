@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "propdesign"
+version = "1.0.0"
+description = "Propeller design and analysis: XFOIL polars, BEMT, minimum-induced-loss design, motor matching, CAD and flight-simulator export"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Arun Janakiraman" }]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "scipy>=1.11", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+cad = ["cadquery>=2.4"]
+test = ["pytest>=7"]
+
+[project.urls]
+Repository = "https://github.com/ArunJanis/UAV-Propeller-Design"
+
+[tool.setuptools]
+packages = ["propdesign"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "UAV-Propeller-Design: propeller design and analysis with BEMT, XFOIL, CAD and 6-DOF simulator export"
+authors:
+  - family-names: Janakiraman
+    given-names: Arun
+    orcid: "https://orcid.org/0009-0000-1607-2373"
+version: 1.0.0
+date-released: 2026-12-06
+license: MIT
+repository-code: "https://github.com/ArunJanis/UAV-Propeller-Design"
